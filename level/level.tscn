@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://k0di3np5sewu"]
+
+[ext_resource type="Texture2D" uid="uid://cfdpp5lebs5j2" path="res://level/checkboard.png" id="1_7lnir"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5gx2l"]
+albedo_color = Color(0.21497741, 0.6948711, 0.6451536, 1)
+albedo_texture = ExtResource("1_7lnir")
+uv1_scale = Vector3(0.255, 0.255, 0.255)
+uv1_triplanar = true
+
+[node name="Level" type="Node3D" unique_id=743079241]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=2040484474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+use_collision = true
+size = Vector3(100, 0.2, 100)
+material = SubResource("StandardMaterial3D_5gx2l")

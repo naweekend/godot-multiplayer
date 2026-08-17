@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://sqm3qjg6i20d"]
+
+[ext_resource type="PackedScene" uid="uid://cge6cpo44qrbs" path="res://guns/blaster-b.glb" id="1_08c3m"]
+
+[node name="Pistol" type="Node3D" unique_id=148034246]
+
+[node name="Mesh" parent="." unique_id=37767357 instance=ExtResource("1_08c3m")]
